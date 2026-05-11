@@ -1,0 +1,38 @@
+<p>REGISTRO DE CURSOS</p>
+<form (ngSubmit)="guardar()">
+    <label>NCurso</label>
+    <input [(ngModel)]="ncurso"   name="ncurso"  placeholder="Escriba el curso">
+    <label>Instructor</label>
+    <input [(ngModel)]="instructor"   name="instructor"  placeholder="Escriba el instructor">
+    <label>Duracion</label>
+    <input [(ngModel)]="duracion"   name="duracion"  placeholder="Escriba la duracion">
+    <label>Jornada</label>
+    <input [(ngModel)]="jornada"   name="jornada"  placeholder="Escriba la jornada">
+    <button type="submit">Guardar</button>
+    <button (click)="cancelar()">Cancelar</button>
+
+
+</form>
+<table>
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Instructor</th>
+            <th>Duracion</th>
+            <th>Jornada</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr *ngFor="let i of cLista">
+            <td>{{i.ncurso}}</td>
+            <td>{{i.instructor}}</td>
+            <td>{{i.duracion}}</td>
+            <td>{{i.jornada}}</td>
+        </tr>
+    </tbody>
+
+
+
+
+</table>

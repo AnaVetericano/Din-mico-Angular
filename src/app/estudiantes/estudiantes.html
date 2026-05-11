@@ -1,0 +1,36 @@
+<p>REGISTRO DE ESTUDIANTES</p>
+<form (ngSubmit)="guardar()">
+    <label>Nombre</label>
+    <input [(ngModel)]="nombre"  name="nombre"  placeholder="Escriba su nombre">
+    <label>Apellido</label>
+    <input [(ngModel)]="apellido"  name="apellido"  placeholder="Escriba su apellido">
+    <label>Edad</label>
+    <input [(ngModel)]="edad"  name="edad"  placeholder="Escriba su edad">
+    <label>Programa</label>
+    <input [(ngModel)]="programa"  name="programa"  placeholder="Escriba el programa de formacion">
+    <button type="submit">Guardar</button>
+    <button (click)="cancelar()">Cancelar</button>
+</form>
+<table>
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Edad</th>
+            <th>Programa</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr *ngFor="let i of eLista">
+            <td>{{i.nombre}}</td>
+            <td>{{i.apellido}}</td>
+            <td>{{i.edad}}</td>
+            <td>{{i.programa}}</td>
+        </tr>
+    </tbody>
+
+
+
+
+</table>
